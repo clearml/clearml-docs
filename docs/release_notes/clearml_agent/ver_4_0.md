@@ -2,6 +2,11 @@
 title: Version 4.0
 ---
 
+### ClearML Agent 4.0.18
+
+**New Features and Bug Fixes**
+* SNUG: report Kiro CLI prompt-cache read and write tokens so Kiro sessions show cache usage in the usage dashboard (enterprise server required)
+
 ### ClearML Agent 4.0.17
 
 **New Features and Bug Fixes**
