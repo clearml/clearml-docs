@@ -59,6 +59,23 @@ if val_log['iou'] > best_iou:
 Alternatively, update a model through its associated task, using the [`Task.update_output_model`](../references/sdk/task.md#update_output_model)
 method. 
 
+### Storing Serving Options
+You can store a model's serving configuration (engine, endpoint, inputs and outputs, and so on) with the model itself, 
+in the model's metadata, so the information needed to deploy it stays with the model.
+
+Use the following model methods at the end of training, after `update_weights()`:
+* `set_serving_engine()` - Serving engine (e.g. `sklearn`, `triton`)
+* `set_serving_endpoint()` - Endpoint name and version
+* `set_serving_io()` - Input and output tensor sizes, types, and names (required by the `triton` engine)
+* `set_serving_aux_config()` - Engine-specific settings
+* `set_serving_input_example()` - Example of the model's input
+* `set_serving_preprocess()` - Preprocessing code
+* `set_serving_requirements()` - Python packages the model needs when served
+
+Use `get_serving_options()` to read the stored options back. For more information, see the 
+[OutputModel](../references/sdk/model_outputmodel.md) reference. For complete examples, see [`sklearn_pipeline_serving_options.py`](https://github.com/clearml/clearml/blob/master/examples/frameworks/scikit-learn/sklearn_pipeline_serving_options.py) 
+and [`pytorch_mnist_serving_options.py`](https://github.com/clearml/clearml/blob/master/examples/frameworks/pytorch/pytorch_mnist_serving_options.py).
+
 ## Input Models
 
 ### Using Registered Models

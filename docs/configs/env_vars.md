@@ -41,6 +41,7 @@ Overrides Repository Auto-logging
 |**CLEARML_VCS_STATUS** | Repository status              |
 |**CLEARML_VCS_DIFF** |  Base64 encoded string. Holds repo diff logged to a task. If set to an empty string, uncommitted changes are not logged. Note: Overriding CLEARML_VCS_DIFF may change the results of a task when executed remotely |
 |**CLEARML_VCS_ENTRY_POINT** | Entry point script             |
+|**CLEARML_VCS_DETECT_SUPERPROJECT** | Boolean. <br/> When set to `1`, if a script runs inside a git submodule, ClearML logs the outermost super-project as the task's repository, with the entry point relative to the super-project root. Overrides the [`sdk.development.vcs_detect_superproject`](clearml_conf.md#sdkdevelopment) configuration option |
 
 ### Server Connection
 |Name|Description|

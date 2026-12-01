@@ -1380,6 +1380,22 @@ metrics, network, AWS S3 buckets and credentials, Google Cloud Storage, Azure St
     * `true` - Run asynchronously
     * `false` - Do not run asynchronously
 
+---
+
+**`sdk.development.vcs_detect_superproject`** (*bool*)
+
+* For development mode, indicates whether to detect the git super-project when a script runs inside a git submodule. 
+  When enabled, ClearML logs the outermost super-project (the top-level repository containing the submodule) as the 
+  task's repository, with the entry point relative to the super-project root. Uncommitted changes in the submodule are 
+  still captured in the super-project's diff.
+  
+  The values are:
+
+    * `true` - Detect the super-project
+    * `false` - Use the submodule as the repository (default)
+
+* The `CLEARML_VCS_DETECT_SUPERPROJECT` [environment variable](env_vars.md#vcs) overrides this option.
+
 <br/>
 
 ##### sdk.development.worker
