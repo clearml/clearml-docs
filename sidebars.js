@@ -335,10 +335,10 @@ module.exports = {
             {
                 'Open Source':
                         [
-                           'release_notes/sdk/open_source/ver_2_3',
+                           'release_notes/sdk/open_source/ver_2_4',
                            {
                                 'Older Versions': [
-                                   'release_notes/sdk/open_source/ver_2_2', 'release_notes/sdk/open_source/ver_2_1', 'release_notes/sdk/open_source/ver_2_0',
+                                   'release_notes/sdk/open_source/ver_2_3', 'release_notes/sdk/open_source/ver_2_2', 'release_notes/sdk/open_source/ver_2_1', 'release_notes/sdk/open_source/ver_2_0',
                                    'release_notes/sdk/open_source/ver_1_18', 'release_notes/sdk/open_source/ver_1_17',
                                    'release_notes/sdk/open_source/ver_1_16', 'release_notes/sdk/open_source/ver_1_15',
                                    'release_notes/sdk/open_source/ver_1_14', 'release_notes/sdk/open_source/ver_1_13',
@@ -396,14 +396,15 @@ module.exports = {
             'Enterprise Helm Charts': [
                 {
                     'ClearML Server': [
-                        'release_notes/helm/clearml-enterprise/11.0',
+                        'release_notes/helm/clearml-enterprise/11.2',
 
                         {
                             'Older Versions': [
-                                'release_notes/helm/clearml-enterprise/10.13',
-                                'release_notes/helm/clearml-enterprise/10.12', 'release_notes/helm/clearml-enterprise/10.11',
-                                'release_notes/helm/clearml-enterprise/10.10', 'release_notes/helm/clearml-enterprise/10.9',
-                                'release_notes/helm/clearml-enterprise/10.8', 'release_notes/helm/clearml-enterprise/10.7'
+                                'release_notes/helm/clearml-enterprise/11.1', 'release_notes/helm/clearml-enterprise/11.0',
+                                'release_notes/helm/clearml-enterprise/10.13', 'release_notes/helm/clearml-enterprise/10.12',
+                                'release_notes/helm/clearml-enterprise/10.11', 'release_notes/helm/clearml-enterprise/10.10',
+                                'release_notes/helm/clearml-enterprise/10.9', 'release_notes/helm/clearml-enterprise/10.8',
+                                'release_notes/helm/clearml-enterprise/10.7'
                             ]
                         }
                     ]
@@ -423,11 +424,11 @@ module.exports = {
                 },
                 {
                     'AI Application Gateway': [
-                        'release_notes/helm/clearml-enterprise-app-gateway/3.3',
+                        'release_notes/helm/clearml-enterprise-app-gateway/3.4',
 
                         {
                             'Older Versions': [
-                                'release_notes/helm/clearml-enterprise-app-gateway/3.2',
+                                'release_notes/helm/clearml-enterprise-app-gateway/3.3', 'release_notes/helm/clearml-enterprise-app-gateway/3.2',
                                 'release_notes/helm/clearml-enterprise-app-gateway/3.1', 'release_notes/helm/clearml-enterprise-app-gateway/3.0',
                                 'release_notes/helm/clearml-enterprise-app-gateway/2.1', 'release_notes/helm/clearml-enterprise-app-gateway/2.0'
                             ]
@@ -436,11 +437,11 @@ module.exports = {
                 },
                 {
                     'Platform Management Center': [
-                        'release_notes/helm/clearml-enterprise-platform-management/1.2',
+                        'release_notes/helm/clearml-enterprise-platform-management/1.3',
 
                         {
                             'Older Versions': [
-                                'release_notes/helm/clearml-enterprise-platform-management/1.1',
+                                'release_notes/helm/clearml-enterprise-platform-management/1.2', 'release_notes/helm/clearml-enterprise-platform-management/1.1',
                             ]
                         }
                     ]

@@ -2,6 +2,15 @@
 title: Version 4.0
 ---
 
+### ClearML Agent 4.0.19
+
+**New Features and Bug Fixes**
+* Hide credentials in the agent configuration printout and Docker command. Vault-provided `aws_access_key_id`, 
+  `docker login -p`, `--password-stdin`, `curl -u`, URL passwords, and credential headers are now masked in the 
+  "Current configuration" and "Executing: ..." lines
+* SNUG proxy: Correctly end bodiless responses (HEAD, 1xx, 204, 304) instead of waiting for body bytes, which previously 
+  hung keep-alive connections (e.g. npm with a warm cache stalling for the 5-minute fetch timeout per 304 response)
+
 ### ClearML Agent 4.0.18
 
 **New Features and Bug Fixes**

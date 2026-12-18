@@ -18,6 +18,9 @@ method.
 * [create_qa_entries.py](https://github.com/clearml/clearml/blob/master/examples/hyperdatasets/create_qa_entries.py) - 
 Demonstrates [extending `DataEntry`/`DataSubEntry`](clearml/data_entries.md#extending-data-entries) with custom 
 subclasses, and storing embedding vectors on entries for [vector search](clearml/vector_search.md).
+* [create_doc_entries.py](https://github.com/clearml/clearml/blob/master/examples/hyperdatasets/create_doc_entries.py) - 
+Demonstrates registering text documents as `DataEntry` objects with a custom `DataSubEntry` subclass, optionally 
+with embedding vectors for [vector search](clearml/vector_search.md).
 
 After executing any of these scripts, you can view your HyperDataset contents and details in the UI.   
 
@@ -38,6 +41,12 @@ The [vector_search.py](https://github.com/clearml/clearml/blob/master/examples/h
 example demonstrates resolving a HyperDataset version and calling 
 [`vector_search`](clearml/vector_search.md#searching-by-vector) to retrieve the entries nearest to a reference 
 embedding.
+
+#### Fine-Tuning an LLM
+The [finetune_qa_lora.py](https://github.com/clearml/clearml/blob/master/examples/hyperdatasets/finetune_qa_lora.py) 
+example demonstrates fine-tuning an LLM with LoRA on the question/answer entries registered by `create_qa_entries.py`, 
+streaming them through a [DataView](clearml/dataviews.md) as custom `DataEntry` subclass objects. It also 
+demonstrates running the training across multiple nodes.
 
 ## allegroai (Legacy)
 

@@ -171,3 +171,8 @@ Custom subclasses are preserved end to end: entries registered with
 [`HyperDataset.add_data_entries()`](../../references/sdk/hpd_hyperdataset.md#add_data_entries) come
 back from [`DataView.get_iterator()`](dataviews.md#retrieving-entries) as instances of that same subclass, not the
 generic `DataEntry`/`DataSubEntry` base class.
+
+:::note
+Only the subclass's name is stored with the entry. The subclass must be defined or imported in the script that
+retrieves the entries. Otherwise, the entries are returned as the generic base class.
+:::

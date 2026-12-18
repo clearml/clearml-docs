@@ -116,7 +116,9 @@ The `wizard` section defines the entries to display in the application instanceâ
   the name of a field that appears earlier and its expected value. The field will be displayed only if the referenced 
   previous fields were filled with the matching value. See example below.
 * `default_conditional_on` - allows setting a field whose default value depends on the value of a previous field in the wizard. 
-  Need to specify the `name` of the previous field and a `value` dictionary, in which each key is a potential value of the previous field and each value is the default value for the default_conditional_field. 
+  Need to specify the `name` of the previous field and a `values` dictionary, in which each key is a potential value of the previous field and each value is the default value for the default_conditional_field. 
+  Several fields can set `default_conditional_on` with the same previous field: changing that field's value updates every one of them. 
+  If the new value is not a key in a field's `values` dictionary, that field is set back to its `default`. 
 * `choices` - for dropdown - Can be either an array of hard-coded options, for example: `["Option 1","Option 2"]`, or a ClearML object, such as task, project, queue to choose from. The following should be specified:
   * `source` - The source object. One of following:
     * `project`
