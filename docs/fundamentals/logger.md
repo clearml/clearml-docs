@@ -67,6 +67,27 @@ charts.
 The object used for reporting metrics is called **logger** and is obtained by calling [`Task.get_logger()`](../references/sdk/task.md#get_logger).
 
 
+### Choosing what to report
+
+You can track a data-processing task even when there is no training loop. Record inputs with the task and use its logger for measured results:
+
+* For a setting that controls the run, such as the expected number of columns, use [`Task.connect()`](hyperparameters.md).
+* For repeated measurements, use [`Logger.report_scalar()`](../references/sdk/logger.md#report_scalar). The title names the chart, the series names a line on that chart, and the iteration locates a measurement on the horizontal axis. It can be a file number rather than a training step.
+* For a single result, such as the total number of rows processed, use [`Logger.report_single_value()`](../references/sdk/logger.md#report_single_value). No iteration is needed.
+
+For example, given an initialized task, record the row counts for two files:
+
+```python
+config = task.connect({"expected_columns": 3})
+logger = task.get_logger()
+row_counts = [120, 95]
+for file_number, rows in enumerate(row_counts, start=1):
+    logger.report_scalar(title="Rows per file", series="input", value=rows, iteration=file_number)
+logger.report_single_value(name="Total rows", value=sum(row_counts))
+```
+
+To describe a dataset version rather than this task or its results, attach metadata to the dataset with [`Dataset.set_metadata()`](../references/sdk/dataset.md#set_metadata).
+
 ### Media Reporting
 
 ClearML also supports reporting media (such as audio, video and images) for every iteration.
