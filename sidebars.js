@@ -293,10 +293,10 @@ module.exports = {
             {
                 'Open Source':
                         [
-                           'release_notes/clearml_server/open_source/ver_2_4',
+                           'release_notes/clearml_server/open_source/ver_2_6',
                            {
                                'Older Versions': [
-                                   'release_notes/clearml_server/open_source/ver_2_3', 'release_notes/clearml_server/open_source/ver_2_2',
+                                   'release_notes/clearml_server/open_source/ver_2_4', 'release_notes/clearml_server/open_source/ver_2_3', 'release_notes/clearml_server/open_source/ver_2_2',
                                    'release_notes/clearml_server/open_source/ver_2_1', 'release_notes/clearml_server/open_source/ver_2_0',
                                    'release_notes/clearml_server/open_source/ver_1_17', 'release_notes/clearml_server/open_source/ver_1_16',
                                    'release_notes/clearml_server/open_source/ver_1_15', 'release_notes/clearml_server/open_source/ver_1_14',

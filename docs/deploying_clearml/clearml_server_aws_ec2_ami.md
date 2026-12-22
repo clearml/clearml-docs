@@ -114,42 +114,41 @@ The following section contains a list of AMI Image IDs per-region for the latest
 
 ### Latest Version
 
-#### v2.4.0
+#### v2.6.0
 
-* **af-south-1** : ami-068df71694c6e2a57
-* **ap-east-1** : ami-0386dc8305161f9dc
-* **ap-east-2** : ami-07ab60bd56e869fcd
-* **ap-northeast-1** : ami-0dca6a76f7f0f537c
-* **ap-northeast-2** : ami-071fe1b83a0d95e35
-* **ap-northeast-3** : ami-0010718f3233b3f24
-* **ap-south-1** : ami-03023393db1a30812
-* **ap-south-2** : ami-0ff10f98f5da78891
-* **ap-southeast-1** : ami-0a80b1d9cbb62bb05
-* **ap-southeast-2** : ami-0e321ac44d1c227a7
-* **ap-southeast-3** : ami-0c12916ca9c6463af
-* **ap-southeast-4** : ami-0ea05a699219c1282
-* **ap-southeast-5** : ami-0c92ad7709f425982
-* **ap-southeast-6** : ami-029b72488d03cb51d
-* **ap-southeast-7** : ami-055ec9c573a5796da
-* **ca-central-1** : ami-022df3b49a616f1f3
-* **ca-west-1** : ami-04cf544c3e4c470b8
-* **eu-central-1** : ami-0aaefdf9e8b8ae137
-* **eu-central-2** : ami-095fae5826e9bc3e9
-* **eu-north-1** : ami-0863e657bd3f8e330
-* **eu-south-1** : ami-006f6255e2209a70c
-* **eu-south-2** : ami-0bc09a9106afa2807
-* **eu-west-1** : ami-07f0a5d7c5f555d33
-* **eu-west-2** : ami-0aae247b8876d3481
-* **eu-west-3** : ami-0b3a3e3d3cb3dbc09
-* **il-central-1** : ami-0ae2fede32d17c841
-* **me-central-1** : ami-0c03f6b9aec7c74cc
-* **me-south-1** : ami-0fde762bcd744b263
-* **mx-central-1** : ami-094932609fbd2516a
-* **sa-east-1** : ami-02467000443969fdd
-* **us-east-1** : ami-06f1d4710a674b3d9
-* **us-east-2** : ami-0d82549dc6be161af
-* **us-west-1** : ami-0ed1379d7da71aa0b
-* **us-west-2** : ami-0151c8dffe0da14d9
+* **af-south-1** : ami-0d3b1cec0d49230b0
+* **ap-east-1** : ami-0e9db9e7a07424a3c
+* **ap-east-2** : ami-0f2f5d3e8b05bf8d8
+* **ap-northeast-1** : ami-0bf314076d0ccaf41
+* **ap-northeast-2** : ami-0db7b890c1d2478f0
+* **ap-northeast-3** : ami-07d3c41719a0a9e7a
+* **ap-south-1** : ami-0ace97f6a66862b43
+* **ap-south-2** : ami-0b43897484b45ebba
+* **ap-southeast-1** : ami-0ae847887dfe6dd79
+* **ap-southeast-2** : ami-0b9fb7508f871a552
+* **ap-southeast-3** : ami-070a33a301698fc45
+* **ap-southeast-4** : ami-052979f76ebe9aa3a
+* **ap-southeast-5** : ami-00af58653760325a5
+* **ap-southeast-6** : ami-0bad5a4332a07f7b0
+* **ap-southeast-7** : ami-0e54db638cd48202f
+* **ca-central-1** : ami-00f851be00f753243
+* **ca-west-1** : ami-0b9ece5dee4a9aa99
+* **eu-central-1** : ami-03c61e4262c2b1809
+* **eu-central-2** : ami-057b04404c0c9c5ef
+* **eu-north-1** : ami-06658bd5340115f68
+* **eu-south-1** : ami-0e4996dc638463a17
+* **eu-south-2** : ami-0d378f4b988743814
+* **eu-west-1** : ami-0faf02e2250d90f88
+* **eu-west-2** : ami-09c8d3dacb9085350
+* **eu-west-3** : ami-050cd713a9fef501f
+* **il-central-1** : ami-06cf6ddd90e67bcb5
+* **me-central-1** : ami-0f55fd733c45fcf03
+* **mx-central-1** : ami-0bd068f620434461a
+* **sa-east-1** : ami-05617a9cffb13630b
+* **us-east-1** : ami-0e34d9d0e927f12c8
+* **us-east-2** : ami-0a1b7999ab7ed1207
+* **us-west-1** : ami-0fe7e15bae8b28463
+* **us-west-2** : ami-02bae2c2b0bdefc7c
 
 ## Next Step
 

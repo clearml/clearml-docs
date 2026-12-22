@@ -355,6 +355,40 @@ agentk8sglue:
             nvidia.com/gpu: 1
 ```
 
+## NVLink GPU Groups
+
+On some servers, NVLink connects GPUs in groups rather than all together. For example, 8x H200 NVL GPUs often form
+two groups, GPUs 0-3 and 4-7. Multi-GPU tasks run faster when all their GPUs come from one group.
+
+Starting from Helm chart version 1.3.9 (`clearml-fractional-gpu-injector`), you can configure CFGI to place each
+multi-GPU pod inside one group whenever a group has room. CFGI chooses the group with the fewest free GPUs that still
+fits, so whole groups stay free.
+
+This is disabled by default. To enable it, define the groups in your `cfgi-values.override.yaml`:
+
+```yaml
+webhook:
+  binPacking:
+    enabled: true
+    gpuGroups:
+      - groups: ["0-3", "4-7"]
+        nodeSelector:              # Optional
+          nvidia.com/gpu.product: NVIDIA-H200-NVL
+    gpuGroupsStrict: false
+```
+
+* `enabled`: Must be `true` (default) to use `gpuGroups`. Otherwise, the Helm installation fails.
+* `groups`: GPU indices, matching the `nvidia.com/gpu-<INDEX>` resources configured above (e.g. `"0-3"` or
+  `"0,2,4-5"`). To see a node's groups, run `nvidia-smi topo -m` on it: GPUs connected by `NV#` links share a group.
+  Each GPU left out of every group is treated as a separate one-GPU group.
+* `nodeSelector`: The node labels the groups apply to. The first matching entry applies, and an entry without
+  `nodeSelector` matches every node. Nodes that match no entry are treated as a single group.
+* `gpuGroupsStrict`: What happens when no single group has room for a multi-GPU pod. `false` (default) assigns GPUs
+  from as few groups as possible. `true` rejects the pod, and the task fails.
+
+Among equally free GPUs, single-GPU and fractional pods go to the busiest group, leaving whole groups free for
+multi-GPU pods. Pods that need more GPUs than a group holds always use as few groups as possible.
+
 ## Disabling Fractions
 
 To revert to standard GPU scheduling (without time slicing): 

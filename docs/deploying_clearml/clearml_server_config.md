@@ -488,6 +488,26 @@ CLEARML_FILES_HOST="http://localhost:8081"
 ```
 
 
+### API Request Size Limit
+
+Starting with v2.6.0, the API server rejects requests with a body larger than 256 MiB. 
+
+To change the limit, set `request.max_size_mb` in the `apiserver.conf` file, or use the 
+`CLEARML__APISERVER__REQUEST__MAX_SIZE_MB=512` environment variable. Set to `0` for no limit.
+
+
+### Tag Limit
+
+By default, the API server returns all available tags when listing the tags used in a workspace or project (for example, to 
+populate tag menus in the UI). In workspaces with a very large number of tags, you can limit how many are returned (available 
+from v2.6.0). 
+
+To set a limit, set `organization.tags.max_returned` in the `services.conf` file, or use `CLEARML__SERVICES__ORGANIZATION__TAGS__MAX_RETURNED=1000`
+environment variable. Set to `0` (default) for no limit.
+
+Tags are sorted, and the first ones up to the limit are returned. 
+
+
 ### Custom UI Context Menu Actions
 
 :::important[Enterprise Feature]

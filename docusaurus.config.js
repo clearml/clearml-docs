@@ -142,7 +142,7 @@ module.exports = {
             },
             {
               label: 'Release Notes',
-              to: '/docs/release_notes/clearml_server/open_source/ver_2_4',
+              to: '/docs/release_notes/clearml_server/open_source/ver_2_6',
               activeBaseRegex: '^/docs/latest/docs/release_notes/',
             },
 

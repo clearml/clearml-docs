@@ -52,7 +52,7 @@ apiserver:
       fileContent: |-
         app_wizard_overrides {
           "jupyter-lab" {
-            "container" {
+            "docker_image" {
               "default": "python:3.11"
               "options": ["python:3.12", "python:3.11", "python:3.8"]
             }
@@ -81,7 +81,7 @@ to view the name of that field in the application specification file.
     ```
     app_wizard_overrides {
        "jupyter-lab" {
-         "container" {
+         "docker_image" {
            "default": "python:3.11"
            "options": ["python:3.12", "python:3.11", "python:3.8"]
          }
@@ -94,7 +94,7 @@ to view the name of that field in the application specification file.
     ```
     app_wizard_overrides {
        "jupyter-lab" {
-          "container" {
+          "docker_image" {
              "default": "python:3.11"
              "options": [
                 {"label": "Python 3.12 Official Image", "value": "python:3.12"},

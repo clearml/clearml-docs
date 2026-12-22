@@ -184,6 +184,7 @@ The following table describes the task states and state transitions.
 | *Draft* | The task is editable. Only tasks in *Draft* mode are editable. The task is not running locally or remotely. | If the task is enqueued for a [worker](../fundamentals/agents_and_queues.md) to fetch and execute, the state becomes *Pending*. |
 | *Pending* | The task was enqueued and is waiting in a queue for a worker to fetch and execute it. | If the task is dequeued, the state becomes *Draft*. |
 | *Running* | The task is running locally or remotely. | If the task is manually or programmatically terminated, the state becomes *Aborted*. |
+| *Aborting* | The task is running and is in the process of being stopped. This status is displayed in the UI only. The SDK and API return the task's status as running (`in_progress`). | When the task stops, the state becomes *Aborted*. |
 | *Completed* | The task ran and terminated successfully. | If the task is reset or cloned, the state of the cloned task or newly cloned task becomes *Draft*. Resetting deletes the logs and output of a previous run. Cloning creates an exact, editable copy. |
 | *Failed* | The task ran and terminated with an error. | The same as *Completed*. |
 | *Aborted* | The task ran, and was manually or programmatically terminated. The server's [non-responsive task monitor](../deploying_clearml/clearml_server_config.md#non-responsive-task-watchdog) aborts a task automatically after no activity has been detected for a specified time interval (configurable). | The same as *Completed*. |
